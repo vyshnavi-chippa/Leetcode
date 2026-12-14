@@ -1,19 +1,16 @@
 class Solution {
     public boolean isValid(String s) {
-        Map<Character,Character> hm=new HashMap<>();
-        Stack<Character> st=new Stack<>();
-        hm.put('{','}');
-        hm.put('(',')');
-        hm.put('[',']');
-        for(int i=0;i<s.length();i++){
-        if(hm.containsKey(s.charAt(i)))
-        st.push(s.charAt(i));
-        
-        else{ 
-            if(st.isEmpty()||hm.get(st.pop())!=s.charAt(i))
-            return false;
-        
-        }}
+        HashMap<Character,Character> hm=new HashMap<>();
+    hm.put(']','[');hm.put(')','(');hm.put('}','{');
+        Stack<Character> st=new Stack();
+        for (char ch:s.toCharArray()){
+            if(ch=='('||ch=='{'||ch=='[')
+            st.push(ch);
+            else if(ch==')'||ch==']'||ch=='}'){
+                if(st.isEmpty()||(st.pop()!=hm.get(ch)))
+                return false;
+            }
+        }
         return st.isEmpty();
     }
 }
