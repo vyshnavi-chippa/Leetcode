@@ -859,4 +859,8 @@ This repository contains the list of programs I executed in leetcode platform
 |  |
 | ------- |
 | [0830-largest-triangle-area](https://github.com/vyshnavi-chippa/Leetcode/tree/master/0830-largest-triangle-area) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/vyshnavi-chippa/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
